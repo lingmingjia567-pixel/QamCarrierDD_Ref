@@ -1,0 +1,16 @@
+Fitter Status : Successful - Tue May 05 22:49:06 2026
+Quartus II 64-Bit Version : 13.1.0 Build 162 10/23/2013 SJ Full Version
+Revision Name : QamCarrier
+Top-level Entity Name : QamCarrier
+Family : Cyclone IV E
+Device : EP4CE15F17C8
+Timing Models : Final
+Total logic elements : 6,168 / 15,408 ( 40 % )
+    Total combinational functions : 5,583 / 15,408 ( 36 % )
+    Dedicated logic registers : 5,625 / 15,408 ( 37 % )
+Total registers : 5625
+Total pins : 98 / 166 ( 59 % )
+Total virtual pins : 0
+Total memory bits : 2,544 / 516,096 ( < 1 % )
+Embedded Multiplier 9-bit elements : 2 / 112 ( 2 % )
+Total PLLs : 0 / 4 ( 0 % )

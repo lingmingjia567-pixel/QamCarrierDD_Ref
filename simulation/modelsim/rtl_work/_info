@@ -1,0 +1,149 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\21503\Desktop\_2015\Chapter_8\Chapter_8\E8_3_QamCarrier\QamCarrierDD\simulation\modelsim
+vDD
+If^80I=`@9]eYZ^X5<lfT<2
+VT_gR_<Oa>BcJoDIkN_6h`1
+Z1 dC:\Users\21503\Desktop\_2015\Chapter_8\Chapter_8\E8_3_QamCarrier\QamCarrierDD\simulation\modelsim
+Z2 w1772777448
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/DD.v
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/DD.v
+L0 2
+Z3 OV;L;10.1d;51
+r1
+31
+Z4 o-vlog01compat -work work -O0
+n@d@d
+Z5 !s92 -vlog01compat -work work +incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source -O0
+!i10b 1
+!s100 _aE]fg]k@d_P0K0W9L5_m1
+!s85 0
+!s108 1777992579.856000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/DD.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/DD.v|
+!s101 -O0
+vfir_lpf
+IM_Mil`W]9zzD0_VNb5]P32
+VE@IHMZNG1M_<:GaG;=29o0
+R1
+w1772777444
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/fir_lpf.vo
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/fir_lpf.vo
+L0 31
+R3
+r1
+31
+R4
+Z6 !s92 -vlog01compat -work work +incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD -O0
+!i10b 1
+!s100 X@W6M4zWfWJhzfJo6K6oG0
+!s85 0
+!s108 1777992579.636000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/fir_lpf.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/fir_lpf.vo|
+!s101 -O0
+vLoopFilter
+IjzQbI;GPO`agRZ=]=BQo60
+V6BYGhS[23lMX[IY>G^ZG40
+R1
+R2
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/LoopFilter.v
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/LoopFilter.v
+L0 2
+R3
+r1
+31
+R4
+R5
+n@loop@filter
+!i10b 1
+!s100 G`f:@a[L03G`To^CQWKV^0
+!s85 0
+!s108 1777992579.979000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/LoopFilter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/LoopFilter.v|
+!s101 -O0
+vmult8_8
+IoombgAeTPa3dQIfK?<E3@1
+VlcSL[haK_meMilJN=L=B=1
+R1
+Z7 w1772777446
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/mult8_8.v
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/mult8_8.v
+L0 39
+R3
+r1
+31
+R4
+R6
+!i10b 1
+!s100 ]dIL6=3@R7@z[XoAC?9oL2
+!s85 0
+!s108 1777992580.031000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/mult8_8.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/mult8_8.v|
+!s101 -O0
+vnco
+I@C0ffZA[EAHaYhNUi5OY63
+VL;fJi:;5aVGlbVkgO^bj90
+R1
+R7
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/nco.vo
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/nco.vo
+L0 31
+R3
+r1
+31
+R4
+R6
+!i10b 1
+!s100 XBON^?9bY`zCdRncTc1nZ0
+!s85 0
+!s108 1777992579.541000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/nco.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/nco.vo|
+!s101 -O0
+vQamCarrier
+IhB<BhmnnWeFfJCColX2EJ0
+VE=E4_ZEn@D85W`CLBOX]Q1
+R1
+R2
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/QamCarrier.v
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/QamCarrier.v
+L0 2
+R3
+r1
+31
+R4
+R5
+n@qam@carrier
+!i10b 1
+!s100 H9A2I@B]=8VB[<4I9Sa6`2
+!s85 0
+!s108 1777992579.919000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/QamCarrier.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/source/QamCarrier.v|
+!s101 -O0
+vQamCarrier_vlg_tst
+!i10b 1
+!s100 Li5M6BZ1IgZ17RkGYn4AJ3
+IGOQS>X35I3H6DV=;IoUSz3
+VDlimUT_6Xk_AK0G:KD?EC0
+R1
+R2
+8C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim/QamCarrier.vt
+FC:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim/QamCarrier.vt
+L0 28
+R3
+r1
+!s85 0
+31
+!s108 1777992580.095000
+!s107 C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim/QamCarrier.vt|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim|C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim/QamCarrier.vt|
+!s101 -O0
+R4
+!s92 -vlog01compat -work work +incdir+C:/Users/21503/Desktop/_2015/Chapter_8/Chapter_8/E8_3_QamCarrier/QamCarrierDD/simulation/modelsim -O0
+n@qam@carrier_vlg_tst

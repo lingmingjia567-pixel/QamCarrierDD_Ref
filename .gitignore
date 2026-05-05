@@ -1,0 +1,6 @@
+﻿db/
+incremental_db/
+*.rpt
+*.jdi
+*.qws
+*.qdf
